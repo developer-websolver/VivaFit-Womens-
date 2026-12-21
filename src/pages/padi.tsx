@@ -8,7 +8,7 @@ import TestimoniesPage from "../testimonies";
 
 const gymImages = [
     Image1
-    
+
 ];
 
 function Padi() {
@@ -237,10 +237,17 @@ function Padi() {
                                             Phone
                                         </p>
                                         <Link
-                                            to="tel:+91 90927 11121"
+                                            to="tel:+91 +91 89398 60070"
                                             className="mt-1 block break-all text-sm font-medium text-gray-200 transition hover:text-[#B6FF00] sm:text-base"
                                         >
-                                            +91 90927 11121
+                                            +91 89398 60070
+
+                                        </Link>
+                                        <Link
+                                            to="tel:+91 89398 60071"
+                                            className="mt-1 block break-all text-sm font-medium text-gray-200 transition hover:text-[#B6FF00] sm:text-base"
+                                        >
+                                            +91 89398 60071
 
                                         </Link>
                                     </div>
